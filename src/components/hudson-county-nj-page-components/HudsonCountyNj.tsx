@@ -255,6 +255,7 @@ export const HudsonCountyNj: React.FC = () => {
                     </h3>
                     <span className="ml-4 flex-shrink-0 text-slate-500">
                       <svg
+                        aria-hidden="true"
                         className={`w-5 h-5 transform transition-transform duration-200 ${isOpen ? 'rotate-180 text-[#c02f2d]' : ''}`}
                         fill="none"
                         viewBox="0 0 24 24"

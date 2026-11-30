@@ -21,6 +21,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/drain-cleaning-services-bergen-county-nj.php",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/plumbing-services-hudson-county-nj.php",
+        destination: "/",
+        permanent: true,
+      },
+      {
         source: "/drain-cleaning-sewer-repair-service-bloomingdale-nj",
         destination: "/",
         permanent: true,

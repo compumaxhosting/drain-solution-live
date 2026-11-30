@@ -52,7 +52,7 @@ export const FixedBottomBar: React.FC<FixedBottomBarProps> = ({
           className="flex flex-col items-center justify-center rounded-xltext-[#ffdf20] hover:bg-yellow-600/60 active:scale-95 transition-all group"
           aria-label="Call Now"
         >
-          <svg className="w-5 h-5 mb-0.5 text-[#ffdf20] group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24">
+          <svg aria-hidden="true" className="w-5 h-5 mb-0.5 text-[#ffdf20] group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24">
             <path
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -71,7 +71,7 @@ export const FixedBottomBar: React.FC<FixedBottomBarProps> = ({
           aria-haspopup="dialog"
           aria-expanded={servicesOpen}
         >
-          <svg className="w-5 h-5 mb-0.5 text-[#ffdf20] group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+          <svg aria-hidden="true" className="w-5 h-5 mb-0.5 text-[#ffdf20] group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
             <path
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -87,7 +87,7 @@ export const FixedBottomBar: React.FC<FixedBottomBarProps> = ({
           className="flex flex-col items-center justify-center rounded-xl text-[#ffdf20] hover:bg-yellow-600/40 active:scale-95 transition-all group"
           aria-label="View Location"
         >
-          <svg className="w-5 h-5 mb-0.5 text-[#ffdf20] group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+          <svg aria-hidden="true" className="w-5 h-5 mb-0.5 text-[#ffdf20] group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
             <path
               strokeLinecap="round"
               strokeLinejoin="round"

@@ -55,6 +55,7 @@ export const ScrollToTop: React.FC<ScrollToTopProps> = ({
       border-2 border-white/40 backdrop-blur-md group ${className}`}
     >
       <svg
+        aria-hidden="true"
         className="w-5 h-5 text-white group-hover:-translate-y-0.5 transition-transform"
         fill="none"
         stroke="currentColor"

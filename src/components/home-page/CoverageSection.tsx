@@ -49,6 +49,7 @@ export default function CoverageSection() {
                     >
                       <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#014485] text-white transition-colors group-hover:bg-white group-hover:text-[#014485]">
                         <svg
+                          aria-hidden="true"
                           className="h-3.5 w-3.5 fill-none stroke-current stroke-[3]"
                           viewBox="0 0 24 24"
                         >
@@ -76,6 +77,7 @@ export default function CoverageSection() {
               >
                 <div className="flex h-6 w-6 items-center justify-center rounded-full bg-white/20">
                   <svg
+                    aria-hidden="true"
                     className="h-3.5 w-3.5 fill-none stroke-white stroke-2"
                     viewBox="0 0 24 24"
                     strokeLinecap="round"

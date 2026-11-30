@@ -151,6 +151,7 @@ export default function Header() {
                   >
                     <span>{item.name}</span>
                     <svg
+                      aria-hidden="true"
                       className={`ml-1 h-3.5 w-3.5 fill-current transition-transform duration-200 ${
                         isDropdownOpen ? "rotate-180" : ""
                       }`}
@@ -262,6 +263,7 @@ export default function Header() {
             className="inline-flex items-center space-x-2 whitespace-nowrap rounded-full bg-yellow-300 px-3 py-2.5 text-xs font-bold uppercase tracking-wide text-[#c02f2d] shadow-sm transition hover:bg-white active:scale-95"
           >
             <svg
+              aria-hidden="true"
               className="h-4 w-4 fill-none stroke-current stroke-2"
               viewBox="0 0 24 24"
               strokeLinecap="round"
@@ -303,6 +305,7 @@ export default function Header() {
             aria-label="Call Now"
           >
             <svg
+              aria-hidden="true"
               className="h-4 w-4 fill-none stroke-current stroke-2"
               viewBox="0 0 24 24"
               strokeLinecap="round"
@@ -339,6 +342,7 @@ export default function Header() {
             className="flex h-10 w-10 items-center justify-center rounded-full text-white transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             <svg
+              aria-hidden="true"
               className="h-6 w-6 sm:h-7 sm:w-7 stroke-current stroke-2"
               viewBox="0 0 24 24"
               strokeLinecap="round"
@@ -380,6 +384,7 @@ export default function Header() {
             className="rounded-full p-2 text-white transition hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
           >
             <svg
+              aria-hidden="true"
               className="w-6 h-6 stroke-current stroke-2"
               viewBox="0 0 24 24"
               strokeLinecap="round"
@@ -435,6 +440,7 @@ export default function Header() {
                     >
                       <span>{item.name}</span>
                       <svg
+                        aria-hidden="true"
                         className={`h-4 w-4 transition-transform duration-200 ${
                           isDropdownExpanded ? "rotate-180" : ""
                         }`}
@@ -527,6 +533,7 @@ export default function Header() {
             className="flex items-center justify-center space-x-2 w-full py-2.5 bg-gray-100/90 text-[#c02f2d] font-bold rounded shadow hover:bg-white transition text-sm uppercase"
           >
             <svg
+              aria-hidden="true"
               className="w-4 h-4 fill-none stroke-current stroke-2"
               viewBox="0 0 24 24"
             >

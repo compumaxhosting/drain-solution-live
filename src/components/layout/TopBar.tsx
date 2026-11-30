@@ -38,6 +38,7 @@ export default function TopBar() {
           {/* Live Local Date & Time */}
           <div className="flex items-center space-x-1.5 font-medium text-[11px] xs:text-[12px] sm:text-[13px] text-white/90 whitespace-nowrap">
             <svg
+              aria-hidden="true"
               className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white shrink-0"
               fill="none"
               viewBox="0 0 24 24"
@@ -61,6 +62,7 @@ export default function TopBar() {
               {[...Array(5)].map((_, i) => (
                 <svg
                   key={i}
+                  aria-hidden="true"
                   className="w-3.5 h-3.5 fill-current drop-shadow-sm"
                   viewBox="0 0 20 20"
                 >
@@ -85,6 +87,7 @@ export default function TopBar() {
             aria-label="Facebook"
           >
             <svg
+              aria-hidden="true"
               className="w-3 h-3 xs:w-3.5 xs:h-3.5 sm:w-4 sm:h-4 fill-white"
               viewBox="0 0 24 24"
             >
@@ -101,6 +104,7 @@ export default function TopBar() {
             aria-label="Instagram"
           >
             <svg
+              aria-hidden="true"
               className="w-3 h-3 xs:w-3.5 xs:h-3.5 sm:w-4 sm:h-4 fill-white"
               viewBox="0 0 24 24"
             >
@@ -167,6 +171,7 @@ export default function TopBar() {
             className="flex items-center space-x-2 text-[15px] font-bold text-white hover:text-red-300 transition whitespace-nowrap"
           >
             <svg
+              aria-hidden="true"
               className="w-5 h-5 text-white shrink-0"
               fill="none"
               viewBox="0 0 24 24"

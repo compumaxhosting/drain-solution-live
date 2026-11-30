@@ -270,6 +270,7 @@ export default function Footer() {
                 className="flex items-center justify-center space-x-2 w-full py-2.5 px-4 rounded-md bg-[#c02f2d] hover:bg-[#a62523] text-xs font-bold uppercase tracking-wider text-white transition-all duration-200 active:scale-95 shadow-md"
               >
                 <svg
+                  aria-hidden="true"
                   className="h-3.5 w-3.5 fill-none stroke-current stroke-2"
                   viewBox="0 0 24 24"
                 >

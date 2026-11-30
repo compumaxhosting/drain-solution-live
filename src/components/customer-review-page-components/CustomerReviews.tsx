@@ -56,7 +56,11 @@ const reviews: Review[] = [
 
 const StarRating = () => {
   return (
-    <div className="flex items-center gap-1">
+    <div
+      className="flex items-center gap-1"
+      role="img"
+      aria-label="5 out of 5 stars"
+    >
       {[1, 2, 3, 4, 5].map((star) => (
         <Star
           key={star}

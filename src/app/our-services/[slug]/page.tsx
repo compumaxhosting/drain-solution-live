@@ -109,7 +109,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                 href="/our-services"
                 className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-widest text-[#014485] hover:text-[#c02f2d] transition-colors"
               >
-                <svg className="h-4 w-4 rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
+                <svg aria-hidden="true" className="h-4 w-4 rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                 </svg>
                 <span>Back to All Services</span>
@@ -185,7 +185,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
               {service.bulletPoints.map((point, idx) => (
                 <li key={idx} className="flex items-start space-x-3 bg-[#fafaf9] p-5 rounded-lg border border-stone-200">
-                  <svg className="h-5 w-5 text-[#c02f2d] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
+                  <svg aria-hidden="true" className="h-5 w-5 text-[#c02f2d] shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                   </svg>
                   <span className="text-sm sm:text-base text-stone-700 font-medium">{point}</span>
@@ -226,6 +226,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
               <span className="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-[#014485]/5 text-[#014485] transition-transform duration-300 group-open:rotate-180">
                 <svg
+                  aria-hidden="true"
                   xmlns="http://www.w3.org/2000/svg"
                   width="20"
                   height="20"

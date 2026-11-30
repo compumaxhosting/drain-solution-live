@@ -49,6 +49,7 @@ export default function HeroSection() {
               className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-lg border border-[#e24442] bg-[#c02f2d] hover:bg-[#a82523] px-7 py-3.5 sm:px-9 sm:py-4 text-sm sm:text-base font-bold text-white shadow-lg transition-all active:scale-[0.98]"
             >
               <svg
+                aria-hidden="true"
                 className="h-5 w-5 shrink-0"
                 viewBox="0 0 24 24"
                 fill="none"

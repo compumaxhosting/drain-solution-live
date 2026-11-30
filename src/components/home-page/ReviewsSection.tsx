@@ -133,7 +133,11 @@ export default function ReviewsSection() {
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/20 pb-6">
-                    <div className="flex items-center space-x-1 text-amber-300" aria-label={`${currentReview.rating} out of 5 stars`}>
+                    <div
+                      className="flex items-center space-x-1 text-amber-300"
+                      role="img"
+                      aria-label={`${currentReview.rating} out of 5 stars`}
+                    >
                       {[...Array(currentReview.rating)].map((_, index) => (
                         <svg
                           key={index}
@@ -198,7 +202,7 @@ export default function ReviewsSection() {
               aria-label="Previous Review"
               className="flex h-10 w-10 items-center justify-center rounded-full bg-[#014485] text-white shadow-md transition-all hover:bg-[#003366] hover:scale-110 active:scale-95"
             >
-              <svg className="h-5 w-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+              <svg aria-hidden="true" className="h-5 w-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
               </svg>
             </button>
@@ -225,7 +229,7 @@ export default function ReviewsSection() {
               aria-label="Next Review"
               className="flex h-10 w-10 items-center justify-center rounded-full bg-[#014485] text-white shadow-md transition-all hover:bg-[#003366] hover:scale-110 active:scale-95"
             >
-              <svg className="h-5 w-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
+              <svg aria-hidden="true" className="h-5 w-5 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
               </svg>
             </button>
