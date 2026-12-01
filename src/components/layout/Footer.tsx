@@ -227,8 +227,6 @@ export default function Footer() {
             </span>
 
             <p className="text-xs sm:text-[13px] text-white/90 leading-snug">
-              P.O. Box 353
-              <br />
               Hawthorne, NJ 07507
             </p>
 
