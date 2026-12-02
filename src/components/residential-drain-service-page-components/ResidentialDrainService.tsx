@@ -438,8 +438,8 @@ const ResidentialDrainService: React.FC = () => {
               { q: "How quickly can residential drain service be scheduled?", a: "Drain Solution Plus advertises same-day service. Actual availability can depend on the nature of the problem, location, and current scheduling capacity." }
             ].map((faq, idx) => (
               <details key={idx} className="group bg-slate-50 border border-slate-200 p-6 rounded shadow-sm">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-bold text-slate-900 [&::-webkit-details-marker]:hidden">
-                  {faq.q}
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 [&::-webkit-details-marker]:hidden">
+                  <h3 className="text-lg font-bold text-slate-900">{faq.q}</h3>
                   <svg
                     aria-hidden="true"
                     className="h-5 w-5 shrink-0 transition-transform group-open:rotate-180"

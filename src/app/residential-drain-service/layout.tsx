@@ -6,9 +6,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Residential Drain Service in Northern NJ | Drain Solution Plus',
+  title: 'Residential Drain Cleaning & Repair in Northern NJ',
   description:
-    'Get residential drain service in Northern NJ from Drain Solution Plus. Drain cleaning, hydro jetting, repairs & video inspections. Call today.',
+    'Need residential drain cleaning or repair in Northern NJ? Drain Solution Plus offers professional drain cleaning, hydro jetting, camera inspections, and drain repairs. Call today!',
   authors: [{ name: 'Drain Solution Plus' }],
   keywords: [
     'residential drain service',
