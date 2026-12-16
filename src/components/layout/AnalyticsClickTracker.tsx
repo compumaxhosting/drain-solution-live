@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 const socialDomains = [
   "facebook.com",
@@ -13,6 +14,18 @@ const socialDomains = [
   "x.com",
   "whatsapp.com",
   "wa.me",
+];
+
+const downloadableExtensions = [
+  ".pdf",
+  ".doc",
+  ".docx",
+  ".xls",
+  ".xlsx",
+  ".ppt",
+  ".pptx",
+  ".csv",
+  ".zip",
 ];
 
 declare global {
@@ -28,6 +41,16 @@ function getSocialDomain(hostname: string) {
 }
 
 export function AnalyticsClickTracker() {
+  const pathname = usePathname();
+
+  useEffect(() => {
+    window.gtag?.("event", "page_view", {
+      page_location: window.location.href,
+      page_path: pathname,
+      page_title: document.title,
+    });
+  }, [pathname]);
+
   useEffect(() => {
     const handleClick = (event: MouseEvent) => {
       if (!(event.target instanceof Element)) return;
@@ -68,6 +91,21 @@ export function AnalyticsClickTracker() {
           button_action: buttonAction,
           button_id: button.id || "",
           click_location: getLocation(button),
+          page_location: window.location.href,
+          page_path: window.location.pathname,
+          page_title: document.title,
+        });
+        return;
+      }
+
+      const summary = event.target.closest("summary");
+      if (summary instanceof HTMLElement) {
+        const details = summary.closest("details");
+        const faqName = getElementName(summary, "FAQ question");
+        sendEvent("faq_click", {
+          faq_question: faqName,
+          faq_action: details?.open ? "collapse" : "expand",
+          click_location: getLocation(summary),
           page_location: window.location.href,
           page_path: window.location.pathname,
           page_title: document.title,
@@ -120,8 +158,35 @@ export function AnalyticsClickTracker() {
         return;
       }
 
+      if (link.protocol === "sms:") {
+        sendEvent("sms_click", {
+          ...baseParameters,
+          phone_number: link.href.replace(/^sms:/i, ""),
+          button_name: linkText,
+        });
+        sendEvent("generate_lead", {
+          lead_type: "sms",
+          lead_button: linkText,
+          page_location: window.location.href,
+          page_path: window.location.pathname,
+        });
+        return;
+      }
+
       if (link.protocol === "http:" || link.protocol === "https:") {
         if (link.origin === window.location.origin) {
+          if (downloadableExtensions.some((extension) => link.pathname.toLowerCase().endsWith(extension))) {
+            sendEvent("file_download_click", {
+              ...baseParameters,
+              file_url: href,
+              file_name: decodeURIComponent(link.pathname.split("/").pop() || "download"),
+              file_extension: downloadableExtensions.find(
+                (extension) => link.pathname.toLowerCase().endsWith(extension),
+              ) || "",
+            });
+            return;
+          }
+
           sendEvent("internal_link_click", baseParameters);
           sendEvent("navigation_click", {
             destination_url: href,
@@ -135,11 +200,19 @@ export function AnalyticsClickTracker() {
 
         const socialDomain = getSocialDomain(link.hostname);
         if (socialDomain) {
+          const isWhatsApp = socialDomain === "whatsapp.com" || socialDomain === "wa.me";
           sendEvent("social_media_click", {
             ...baseParameters,
-            social_platform: socialDomain,
+            social_platform: isWhatsApp ? "WhatsApp" : socialDomain,
             button_name: linkText,
           });
+          if (isWhatsApp) {
+            sendEvent("whatsapp_click", {
+              ...baseParameters,
+              social_platform: "WhatsApp",
+              button_name: linkText,
+            });
+          }
         }
 
         sendEvent("external_link_click", {
@@ -169,13 +242,6 @@ export function AnalyticsClickTracker() {
         page_location: window.location.href,
         page_path: window.location.pathname,
         page_title: document.title,
-      });
-      window.gtag?.("event", "generate_lead", {
-        lead_type: "contact_form",
-        lead_button: submitButton?.textContent?.trim().replace(/\s+/g, " ") ||
-          "Submit",
-        page_location: window.location.href,
-        page_path: window.location.pathname,
       });
     };
 

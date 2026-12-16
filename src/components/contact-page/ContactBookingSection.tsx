@@ -126,9 +126,27 @@ export default function ContactBookingSection() {
         throw new Error(result.error || "Something went wrong.");
       }
 
+      window.gtag?.("event", "form_submit_success", {
+        form_name: "Contact Service Request",
+        page_location: window.location.href,
+        page_path: window.location.pathname,
+      });
+      window.gtag?.("event", "generate_lead", {
+        lead_type: "contact_form",
+        lead_button: "Submit Service Request",
+        page_location: window.location.href,
+        page_path: window.location.pathname,
+      });
+
       setSubmitted(true);
     } catch (error: unknown) {
       console.error("Service request submission failed:", error);
+
+      window.gtag?.("event", "form_submit_error", {
+        form_name: "Contact Service Request",
+        page_location: window.location.href,
+        page_path: window.location.pathname,
+      });
 
       setErrorMessage(
         error instanceof Error

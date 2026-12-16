@@ -83,6 +83,9 @@ export const viewport: Viewport = {
   themeColor: "#ffffff",
 };
 
+const ga4MeasurementId =
+  process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID || "G-CJ1WJDT5JV";
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -253,19 +256,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="site-shell min-h-full flex flex-col">
         <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-NW4RP9WJ"
+          src={`https://www.googletagmanager.com/gtag/js?id=${ga4MeasurementId}`}
           strategy="afterInteractive"
-        />
-        <Script
-          id="google-tag-manager"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){window.dataLayer.push(arguments);}
-              gtag('js', new Date());
-            `,
-          }}
         />
         <Script
           id="google-analytics"
@@ -273,15 +265,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{
             __html: `
               window.dataLayer = window.dataLayer || [];
-              window.gtag = function(){window.dataLayer.push(arguments);};
+              window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
               window.gtag('js', new Date());
-              window.gtag('config', 'G-CJ1WJDT5JV');
+              window.gtag('config', ${JSON.stringify(ga4MeasurementId)}, {
+                send_page_view: false,
+                anonymize_ip: true
+              });
             `,
           }}
-        />
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-CJ1WJDT5JV"
-          strategy="afterInteractive"
         />
         <AnalyticsClickTracker />
         <TopBar />
