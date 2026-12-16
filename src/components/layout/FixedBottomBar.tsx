@@ -49,6 +49,7 @@ export const FixedBottomBar: React.FC<FixedBottomBarProps> = ({
         {/* Call Now Button (Primary CTA) */}
         <a
           href={`tel:${phoneNumber}`}
+          data-analytics-name="Fixed Bar Call Now"
           className="flex flex-col items-center justify-center rounded-xltext-[#ffdf20] hover:bg-yellow-600/60 active:scale-95 transition-all group"
           aria-label="Call Now"
         >
@@ -65,6 +66,7 @@ export const FixedBottomBar: React.FC<FixedBottomBarProps> = ({
         {/* Services Button */}
         <button
           type="button"
+          data-analytics-name="Fixed Bar View Services"
           onClick={() => setServicesOpen(true)}
           className="flex flex-col items-center justify-center rounded-xl text-white hover:bg-yellow-600/40 active:scale-95 transition-all group"
           aria-label="View Services"
@@ -84,6 +86,7 @@ export const FixedBottomBar: React.FC<FixedBottomBarProps> = ({
         {/* Location Button */}
         <a
           href={locationHref}
+          data-analytics-name="Fixed Bar View Location"
           className="flex flex-col items-center justify-center rounded-xl text-[#ffdf20] hover:bg-yellow-600/40 active:scale-95 transition-all group"
           aria-label="View Location"
         >

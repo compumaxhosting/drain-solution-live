@@ -168,6 +168,7 @@ export default function TopBar() {
         <div className="hidden min-[840px]:flex items-center justify-end">
           <a
             href="tel:2018819622"
+            data-analytics-name="Top Bar Call Now"
             className="flex items-center space-x-2 text-[15px] font-bold text-white hover:text-red-300 transition whitespace-nowrap"
           >
             <svg

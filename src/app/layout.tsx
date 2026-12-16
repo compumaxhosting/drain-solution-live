@@ -253,6 +253,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="site-shell min-h-full flex flex-col">
         <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-NW4RP9WJ"
+          strategy="afterInteractive"
+        />
+        <Script
+          id="google-tag-manager"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){window.dataLayer.push(arguments);}
+              gtag('js', new Date());
+            `,
+          }}
+        />
+        <Script
           id="google-analytics"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{

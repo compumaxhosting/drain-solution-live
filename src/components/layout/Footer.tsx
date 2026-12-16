@@ -257,6 +257,7 @@ export default function Footer() {
               {/* Schedule Online Button */}
               <Link
                 href="/contact"
+                data-analytics-name="Footer Schedule Online"
                 className="flex items-center justify-center w-full py-2.5 px-4 rounded-md border border-white/40 bg-white/10 hover:bg-white hover:text-[#014485] text-xs font-bold uppercase tracking-wider text-white transition-all duration-200 active:scale-95 shadow-xs"
               >
                 Schedule Online
@@ -265,6 +266,7 @@ export default function Footer() {
               {/* Call Today Button */}
               <a
                 href="tel:2018819622"
+                data-analytics-name="Footer Call Today"
                 className="flex items-center justify-center space-x-2 w-full py-2.5 px-4 rounded-md bg-[#c02f2d] hover:bg-[#a62523] text-xs font-bold uppercase tracking-wider text-white transition-all duration-200 active:scale-95 shadow-md"
               >
                 <svg

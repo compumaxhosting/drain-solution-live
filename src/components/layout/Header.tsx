@@ -260,6 +260,7 @@ export default function Header() {
 
           <a
             href="tel:2018819622"
+            data-analytics-name="Desktop Header Call Now"
             className="inline-flex items-center space-x-2 whitespace-nowrap rounded-full bg-yellow-300 px-3 py-2.5 text-xs font-bold uppercase tracking-wide text-[#c02f2d] shadow-sm transition hover:bg-white active:scale-95"
           >
             <svg
@@ -276,6 +277,7 @@ export default function Header() {
 
           <a
             href="https://wa.me/19738668122"
+            data-analytics-name="Desktop Header WhatsApp"
             target="_blank"
             rel="noopener noreferrer"
             className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-green-600 transition hover:bg-green-700 active:scale-95"
@@ -301,6 +303,7 @@ export default function Header() {
         <div className="z-20 flex shrink-0 items-center gap-1 sm:gap-2 lg:gap-3 2xl:hidden">
           <a
             href="tel:2018819622"
+            data-analytics-name="Mobile Header Call Now"
             className="flex h-10 w-10 items-center justify-center rounded-full bg-yellow-300 text-[#c02f2d] text-xs font-bold uppercase tracking-wide shadow-sm transition hover:bg-white active:scale-95 sm:h-auto sm:w-auto sm:space-x-1 sm:px-3 sm:py-2"
             aria-label="Call Now"
           >
@@ -334,6 +337,7 @@ export default function Header() {
           </a>
 
           <button
+            data-analytics-name="Mobile Header Open Navigation"
             onClick={() => {
               setMobileDropdownOpen(null);
               setMobileMenuOpen(true);
