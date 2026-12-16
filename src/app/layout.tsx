@@ -274,6 +274,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             `,
           }}
         />
+        <Script
+          id="google-tag-manager"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-NW4RP9WJ"
+          strategy="afterInteractive"
+        />
         <AnalyticsClickTracker />
         <TopBar />
         <Header />
