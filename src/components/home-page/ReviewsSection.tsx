@@ -93,7 +93,7 @@ export default function ReviewsSection() {
 
     const interval = setInterval(() => {
       nextSlide();
-    }, 2000);
+    }, 10000);
 
     return () => clearInterval(interval);
   }, [isPaused, nextSlide]);

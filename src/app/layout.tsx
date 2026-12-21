@@ -258,11 +258,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="site-shell min-h-full flex flex-col">
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${ga4MeasurementId}`}
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         <Script
           id="google-analytics"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `
               window.dataLayer = window.dataLayer || [];
@@ -278,7 +278,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script
           id="google-tag-manager"
           src="https://www.googletagmanager.com/gtm.js?id=GTM-NW4RP9WJ"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         <AnalyticsClickTracker />
         <WebVitals />

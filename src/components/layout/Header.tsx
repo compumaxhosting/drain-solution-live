@@ -87,7 +87,6 @@ export default function Header() {
                     alt="Drain Solution Plus company logo"
                     width={168}
                     height={120}
-                    unoptimized
                     className="h-[48px] w-auto object-contain transition-transform duration-200 hover:scale-105 sm:h-[68px] md:h-[72px] lg:h-[82px] 2xl:h-[94px]"
                   />
                 </Link>

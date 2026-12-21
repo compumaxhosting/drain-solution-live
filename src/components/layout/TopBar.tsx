@@ -25,7 +25,7 @@ export default function TopBar() {
     };
 
     updateDateTime();
-    const timer = setInterval(updateDateTime, 1000);
+    const timer = setInterval(updateDateTime, 60 * 1000);
 
     return () => clearInterval(timer);
   }, []);
