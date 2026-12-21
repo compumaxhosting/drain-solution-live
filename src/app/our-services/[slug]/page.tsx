@@ -10,6 +10,8 @@ interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
+export const revalidate = 86400;
+
 const getParagraphs = (text: string) =>
   {
     const explicitParagraphs = text

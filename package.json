@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "lighthouse": "lighthouse http://localhost:3000 --view"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
@@ -24,6 +25,7 @@
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "^16.4.6",
+    "lighthouse": "^13.9.1",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

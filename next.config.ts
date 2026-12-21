@@ -4,9 +4,6 @@ const nextConfig: NextConfig = {
   experimental: {
     agentUpgrade: "security",
   },
-  images: {
-    unoptimized: true,
-  },
   reactCompiler: true,
   async redirects() {
     return [

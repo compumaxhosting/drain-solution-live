@@ -8,6 +8,7 @@ import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import TopBar from "@/components/layout/TopBar";
+import { WebVitals } from "@/components/WebVitals";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -280,6 +281,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           strategy="afterInteractive"
         />
         <AnalyticsClickTracker />
+        <WebVitals />
         <TopBar />
         <Header />
         {children}
